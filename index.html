@@ -1,0 +1,51 @@
+<html lang="pl">
+    <head>
+        <meta charset="UTF-8">
+        <style>
+            input{
+                margin:10px
+            }
+            input, label{
+                display: flex;
+                flex-direction: column;
+                justify-self: center;
+            }
+            div{
+                background-color: aquamarine;
+                width: 400px;
+                justify-self:center;
+                border-radius: 10px;
+            }
+        </style>
+    </head>
+    <body style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+        <div>
+        <form>
+            <label for="checkbox" name="checkbox">Checkbox
+                <input id="checkbox" type="checkbox" checked>
+                <input id="checkbox" type="checkbox">
+            </label>
+            <label for="textarea" name="textarea">Wył obszar tekstowy</label>
+            <input id="textarea" type="textarea" disabled>
+            <label for="textarea2" name="textarea2">Pole tekstowe na maksimum 100 znaków</label>
+            <input id="textarea2" type="textarea" maxlength="100">
+            <label for="suwak" name="suwak">Suwak (min 10, max 100)</label>
+            <input id="suwak" type="range" min="10" max="100">
+            <label for="textarea3" name="textarea3">Textarea tylko do odczytu</label>
+            <input id="textarea3" type="textarea" readonly><br>
+            <label for="txt" name="txt">Tekst - required</label>
+            <input id="txt" type="text" required>
+            <label for="textarea4" name="textarea4">Textarea na szerokość 50 znaków</label>
+            <input id="textarea4" type="textarea" size="50">
+            <label for="suwak2" name="suwak2">Suwak z krokiem 20</label>
+            <input id="suwak2" type="range" step="20">
+            <label for="textarea5" name="textarea5">Textarea z value</label>
+            <input id="textarea5" type="textarea" value="test">
+            <label for="kod" name="kod">Kod pocztowy</label>
+            <input id="kod" type="textarea" placeholder="Podaj kod pocztowy"  pattern="\d{2}-\d{3}">
+            <label for="przeslij" name="przeslij"></label>
+            <input id="przeslij" type="submit" value="Prześlij">
+        </form>
+        </div>
+    </body>
+</html>
